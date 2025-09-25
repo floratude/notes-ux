@@ -3,13 +3,15 @@
 - how does a user try to solve a problem --- through a product or service 
 - who is a user --- the user is a person who is trying to solve a problem or looking for a product or a service that will help them solve that problem
 
+---
 ### user experience
 - what is a user experience --- it is a journey that the user is trying to take
 - how does the user take that journey --- through the product or service 
-
+---
 
 ### universal design
 - what is the design for widest range of abilites and situations
+---
 
 ### inclusive design
 - what does inclusive design take into account that universal design doesn't
@@ -19,7 +21,7 @@ universial design "one size fits all"
 
 inclusive design "solve for one extend to many"
 ```
-
+---
 ### equity-focused design
 - what does it focus on
 - is accessible and fair to which groups
